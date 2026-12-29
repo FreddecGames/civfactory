@@ -1,0 +1,258 @@
+{
+  "data_version": "1.6.0",
+  
+  "victory_condition": { "martian_colony_victory": 1 },
+  
+  "machines": [
+  
+    { "id": "miner", "power_mw": 2, "cost": { "iron_ingot": 10, "stone": 5 } },
+    { "id": "pumpjack", "power_mw": 5, "cost": { "steel_ingot": 15, "electric_motor": 5, "concrete": 10 } },
+    { "id": "water_pump", "power_mw": 2, "cost": { "iron_ingot": 10, "copper_ingot": 5, "stone": 10 } },
+    { "id": "smelter", "power_mw": 4, "cost": { "stone": 15, "iron_ingot": 5 } },
+    { "id": "arc_furnace", "power_mw": 30, "cost": { "steel_ingot": 30, "concrete": 20, "circuit_board": 10 } },
+    { "id": "refinery", "power_mw": 25, "cost": { "steel_ingot": 25, "concrete": 20, "electric_motor": 5, "circuit_board": 5 } },
+    { "id": "cryo_plant", "power_mw": 40, "cost": { "aluminum_ingot": 30, "steel_ingot": 20, "advanced_processor": 10, "electric_motor": 8 } },
+    { "id": "centrifuge", "power_mw": 50, "cost": { "steel_ingot": 40, "aluminum_ingot": 20, "electric_motor": 15, "advanced_processor": 10 } },
+    { "id": "assembler_t1", "power_mw": 5, "cost": { "iron_ingot": 15, "copper_ingot": 10 } },
+    { "id": "assembler_t2", "power_mw": 20, "cost": { "steel_ingot": 20, "electric_motor": 6, "circuit_board": 10 } },
+    { "id": "assembler_t3", "power_mw": 150, "cost": { "aluminum_ingot": 50, "steel_ingot": 40, "advanced_processor": 20, "electric_motor": 15 } },
+    { "id": "campus_lab", "power_mw": 15, "cost": { "iron_ingot": 20, "copper_wire": 20, "stone": 15 } },
+    { "id": "spaceport", "power_mw": 300, "cost": { "concrete": 500, "steel_ingot": 300, "aluminum_ingot": 250, "advanced_processor": 100, "thermal_shielding_plate": 50 } },
+    
+    { "id": "coal_power_plant", "power_mw": -50, "cost": { "steel_ingot": 20, "copper_wire": 30, "concrete": 25 } },
+    { "id": "oil_power_plant", "power_mw": -120, "cost": { "steel_ingot": 35, "concrete": 40, "electric_motor": 10, "circuit_board": 10 } },
+    { "id": "nuclear_power_plant", "power_mw": -500, "cost": { "concrete": 300, "steel_ingot": 150, "aluminum_ingot": 100, "advanced_processor": 50, "thermal_shielding_plate": 40 } },
+    { "id": "rtg_generator", "power_mw": -80, "cost": { "aluminum_ingot": 40, "thermal_shielding_plate": 20, "superconducting_magnet": 5, "advanced_processor": 10 } }
+  ],
+  "logistics": [
+
+    { "id": "conveyor_belt_t1", "category": "belt", "throughput_per_second": 15, "cost": { "iron_ingot": 2, "stone": 1 } },
+    { "id": "conveyor_belt_t2", "category": "belt", "throughput_per_second": 30, "cost": { "steel_ingot": 2, "electric_motor": 1 } },
+    { "id": "conveyor_belt_t3", "category": "belt", "throughput_per_second": 60, "cost": { "aluminum_ingot": 2, "polymer_composite": 1 } },
+    { "id": "pipe_t1", "category": "pipe", "throughput_per_second": 300, "cost": { "iron_ingot": 1, "copper_ingot": 1 } },
+    { "id": "pipe_t2", "category": "pipe", "throughput_per_second": 1200, "cost": { "steel_ingot": 2, "plastic": 2 } },
+    { "id": "storage_crate", "category": "storage", "storage_type": "solid", "capacity": 2000, "cost": { "iron_ingot": 10, "stone": 10 } },
+    { "id": "industrial_silo", "category": "storage", "storage_type": "solid", "capacity": 10000, "cost": { "steel_ingot": 40, "concrete": 30 } },
+    { "id": "fluid_tank_t1", "category": "storage", "storage_type": "fluid", "capacity": 25000, "cost": { "iron_ingot": 20, "copper_ingot": 10 } },
+    { "id": "fluid_tank_t2", "category": "storage", "storage_type": "fluid", "capacity": 100000, "cost": { "aluminum_ingot": 30, "plastic": 20 } }
+  ],
+  "items": [
+
+    { "id": "iron_ore", "type": "solid", "category": "raw" },
+    { "id": "copper_ore", "type": "solid", "category": "raw" },
+    { "id": "coal", "type": "solid", "category": "raw" },
+    { "id": "stone", "type": "solid", "category": "raw" },
+    { "id": "bauxite", "type": "solid", "category": "raw" },
+    { "id": "uranium_ore", "type": "solid", "category": "raw" },
+    { "id": "crude_oil", "type": "fluid", "category": "raw" },
+    { "id": "water", "type": "fluid", "category": "raw" },
+  
+    { "id": "liquid_nitrogen", "type": "fluid", "category": "intermediate" },
+    { "id": "liquid_oxygen", "type": "fluid", "category": "intermediate" },
+    { "id": "heat_transfer_fluid", "type": "fluid", "category": "intermediate" },
+    { "id": "fuel", "type": "fluid", "category": "intermediate" },
+    { "id": "iron_ingot", "type": "solid", "category": "intermediate" },
+    { "id": "copper_ingot", "type": "solid", "category": "intermediate" },
+    { "id": "steel_ingot", "type": "solid", "category": "intermediate" },
+    { "id": "aluminum_ingot", "type": "solid", "category": "intermediate" },
+    { "id": "silicon_plate", "type": "solid", "category": "intermediate" },
+    { "id": "concrete", "type": "solid", "category": "intermediate" },
+    { "id": "plastic", "type": "solid", "category": "intermediate" },
+    { "id": "copper_wire", "type": "solid", "category": "intermediate" },
+    { "id": "circuit_board", "type": "solid", "category": "intermediate" },
+    { "id": "electric_motor", "type": "solid", "category": "intermediate" },
+  
+    { "id": "superheated_steam", "type": "fluid", "category": "byproduct" },
+    { "id": "depleted_uranium", "type": "solid", "category": "byproduct" },
+    { "id": "nuclear_waste", "type": "solid", "category": "byproduct" },
+    { "id": "vitrified_waste", "type": "solid", "category": "byproduct" },
+
+    { "id": "rocket_fuel", "type": "fluid", "category": "advanced" },
+    { "id": "advanced_processor", "type": "solid", "category": "advanced" },
+    { "id": "robotic_arm", "type": "solid", "category": "advanced" },
+    { "id": "polymer_composite", "type": "solid", "category": "advanced" },
+    { "id": "carbon_nanotubes", "type": "solid", "category": "advanced" },
+    { "id": "reinforced_glass_dome", "type": "solid", "category": "advanced" },
+    { "id": "synthetic_nutrients", "type": "solid", "category": "advanced" },
+    { "id": "life_support_system", "type": "solid", "category": "advanced" },
+    { "id": "enriched_fuel_bars", "type": "solid", "category": "advanced" },
+    { "id": "superconducting_magnet", "type": "solid", "category": "advanced" },
+    { "id": "thermal_shielding_plate", "type": "solid", "category": "advanced" },
+
+    { "id": "science_pack_red", "type": "solid", "category": "science" },
+    { "id": "science_pack_green", "type": "solid", "category": "science" },
+    { "id": "science_pack_blue", "type": "solid", "category": "science" },
+    { "id": "science_pack_purple", "type": "solid", "category": "science" },
+    { "id": "science_pack_yellow", "type": "solid", "category": "science" },
+    { "id": "science_pack_white", "type": "solid", "category": "science" },
+
+    { "id": "earth_satellite", "type": "solid", "category": "milestone" },
+    { "id": "moon_landing_module", "type": "solid", "category": "milestone" },
+  
+    { "id": "mars_reactor", "type": "solid", "category": "endgame_module" },
+    { "id": "mars_hydroponics", "type": "solid", "category": "endgame_module" },
+    { "id": "mars_habitation", "type": "solid", "category": "endgame_module" },
+
+    { "id": "martian_colony_victory", "type": "special", "category": "victory" }
+  ],
+  "technologies": [
+
+    { "id": "tech_mining", "era": "Ancient/Classical", "prerequisites": [], "cost": { "science_pack_red": 20 }, "unlocks": {
+        "machines": ["miner", "smelter", "assembler_t1", "campus_lab"],
+        "logistics": ["storage_crate"],
+        "recipes": ["extract_iron", "extract_copper", "extract_coal", "extract_stone", "smelt_iron", "smelt_copper", "make_science_red"]
+      } },
+    { "id": "tech_engineering", "era": "Classical", "prerequisites": ["tech_mining"], "cost": { "science_pack_red": 50 }, "unlocks": {
+        "machines": ["water_pump"],
+        "logistics": ["conveyor_belt_t1", "pipe_t1", "fluid_tank_t1"],
+        "recipes": ["pump_water", "make_concrete", "make_copper_wire"]
+      } },
+    { "id": "tech_industrialization", "era": "Industrial", "prerequisites": ["tech_engineering"], "cost": { "science_pack_red": 100 }, "unlocks": {
+        "machines": ["assembler_t2", "coal_power_plant"],
+        "logistics": ["conveyor_belt_t2", "industrial_silo"],
+        "recipes": ["smelt_steel", "make_electric_motor", "power_coal", "make_science_green"]
+      } },
+    { "id": "tech_refining", "era": "Modern", "prerequisites": ["tech_industrialization"], "cost": { "science_pack_red": 150, "science_pack_green": 150 }, "unlocks": {
+        "machines": ["pumpjack", "refinery", "oil_power_plant"],
+        "logistics": ["pipe_t2"],
+        "recipes": ["pump_crude_oil", "refine_crude_oil", "power_oil", "make_circuit_board", "make_science_blue"]
+      } },
+    { "id": "tech_flight_and_computers", "era": "Modern", "prerequisites": ["tech_refining"], "cost": { "science_pack_red": 250, "science_pack_green": 250, "science_pack_blue": 200 }, "unlocks": {
+        "machines": ["arc_furnace"],
+        "logistics": ["fluid_tank_t2"],
+        "recipes": ["extract_bauxite", "smelt_aluminum", "make_silicon", "make_advanced_processor", "make_science_purple"]
+      } },
+    { "id": "tech_nuclear_fission", "era": "Atomic",
+	"prerequisites": ["tech_flight_and_computers"],
+	"cost": { "science_pack_red": 400, "science_pack_green": 400, "science_pack_blue": 300, "science_pack_purple": 200 },
+	"unlocks": {
+	"machines": ["centrifuge", "nuclear_power_plant"],
+	"logistics": [],
+	"recipes": ["extract_uranium", "enrich_uranium", "power_nuclear", "recycle_depleted_uranium"]
+	}
+},
+{
+"id": "tech_rocketry",
+"era": "Atomic",
+"prerequisites": ["tech_flight_and_computers"],
+"cost": { "science_pack_red": 500, "science_pack_green": 500, "science_pack_blue": 400, "science_pack_purple": 300 },
+"unlocks": {
+"machines": ["cryo_plant", "assembler_t3", "spaceport"],
+"logistics": [],
+"recipes": ["air_separation", "make_rocket_fuel", "make_heat_transfer_fluid", "milestone_earth_satellite", "launch_earth_satellite"]
+}
+},
+{
+"id": "tech_satellites",
+"era": "Atomic",
+"prerequisites": ["tech_rocketry"],
+"cost": { "science_pack_blue": 500, "science_pack_purple": 400, "science_pack_white": 100 },
+"unlocks": {
+"machines": [],
+"logistics": [],
+"recipes": ["milestone_moon_landing", "launch_moon_landing", "make_science_yellow"]
+}
+},
+{
+"id": "tech_nuclear_fusion",
+"era": "Information",
+"prerequisites": ["tech_nuclear_fission", "tech_satellites"],
+"cost": { "science_pack_purple": 600, "science_pack_yellow": 500, "science_pack_white": 300 },
+"unlocks": {
+"machines": ["rtg_generator"],
+"logistics": [],
+"recipes": ["make_superconducting_magnet", "make_thermal_shielding", "condense_superheated_steam", "reprocess_nuclear_waste", "encapsulate_radiation_shielding", "power_rtg_decay", "mars_reactor"]
+}
+},
+{
+"id": "tech_nanotechnology",
+"era": "Information",
+"prerequisites": ["tech_satellites"],
+"cost": { "science_pack_purple": 600, "science_pack_yellow": 500, "science_pack_white": 300 },
+"unlocks": {
+"machines": [],
+"logistics": [],
+"recipes": ["make_carbon_nanotubes", "make_reinforced_glass_dome", "make_synthetic_nutrients", "mars_hydroponics"]
+}
+},
+{
+"id": "tech_robotics",
+"era": "Information",
+"prerequisites": ["tech_satellites"],
+"cost": { "science_pack_purple": 600, "science_pack_yellow": 500, "science_pack_white": 300 },
+"unlocks": {
+"machines": [],
+"logistics": ["conveyor_belt_t3"],
+"recipes": ["make_robotic_arm", "make_polymer_composite", "make_life_support_system", "mars_habitation"]
+}
+},
+{
+"id": "tech_martian_colonization",
+"era": "Information",
+"prerequisites": ["tech_nuclear_fusion", "tech_nanotechnology", "tech_robotics"],
+"cost": { "science_pack_yellow": 1000, "science_pack_white": 1000 },
+"unlocks": {
+"machines": [],
+"logistics": [],
+"recipes": ["launch_martian_colony"]
+}
+}
+  ],
+  "recipes": [
+	
+		{ "id": "extract_iron", "era": "Ancient/Classical", "machines": ["miner"], "seconds": 1, "inputs": {}, "outputs": { "iron_ore": 1 } },
+		{ "id": "extract_copper", "era": "Ancient/Classical", "machines": ["miner"], "seconds": 1, "inputs": {}, "outputs": { "copper_ore": 1 } },
+		{ "id": "extract_coal", "era": "Ancient/Classical", "machines": ["miner"], "seconds": 1, "inputs": {}, "outputs": { "coal": 1 } },
+		{ "id": "extract_stone", "era": "Ancient/Classical", "machines": ["miner"], "seconds": 1, "inputs": {}, "outputs": { "stone": 1 } },
+		{ "id": "pump_water", "era": "Classical", "machines": ["water_pump"], "seconds": 1, "inputs": {}, "outputs": { "water": 200 } },
+		{ "id": "pump_crude_oil", "era": "Modern", "machines": ["pumpjack"], "seconds": 2, "inputs": {}, "outputs": { "crude_oil": 100 } },
+		{ "id": "extract_bauxite", "era": "Modern", "machines": ["miner"], "seconds": 2, "inputs": {}, "outputs": { "bauxite": 1 } },
+		{ "id": "extract_uranium", "era": "Atomic", "machines": ["miner"], "seconds": 2, "inputs": {}, "outputs": { "uranium_ore": 1 } },
+		{ "id": "smelt_iron", "era": "Ancient/Classical", "machines": ["smelter"], "seconds": 2, "inputs": { "iron_ore": 1 }, "outputs": { "iron_ingot": 1 } },
+		{ "id": "smelt_copper", "era": "Ancient/Classical", "machines": ["smelter"], "seconds": 2, "inputs": { "copper_ore": 1 }, "outputs": { "copper_ingot": 1 } },
+		{ "id": "make_concrete", "era": "Classical", "machines": ["assembler_t1"], "seconds": 4, "inputs": { "stone": 4, "water": 20 }, "outputs": { "concrete": 2 } },
+		{ "id": "smelt_steel", "era": "Industrial", "machines": ["smelter", "arc_furnace"], "seconds": 6, "inputs": { "iron_ingot": 3, "coal": 2 }, "outputs": { "steel_ingot": 1 } },
+		{ "id": "make_copper_wire", "era": "Industrial", "machines": ["assembler_t1"], "seconds": 2, "inputs": { "copper_ingot": 1 }, "outputs": { "copper_wire": 2 } },
+		{ "id": "make_electric_motor", "era": "Industrial", "machines": ["assembler_t2"], "seconds": 8, "inputs": { "steel_ingot": 2, "copper_wire": 6 }, "outputs": { "electric_motor": 1 } },
+		{ "id": "power_coal", "era": "Industrial", "machines": ["coal_power_plant"], "seconds": 4, "inputs": { "coal": 2, "water": 50 }, "outputs": { "superheated_steam": 40 } },
+		{ "id": "refine_crude_oil", "era": "Modern", "machines": ["refinery"], "seconds": 5, "inputs": { "crude_oil": 100 }, "outputs": { "fuel": 60, "plastic": 4 } },
+		{ "id": "smelt_aluminum", "era": "Modern", "machines": ["arc_furnace"], "seconds": 5, "inputs": { "bauxite": 2, "coal": 1 }, "outputs": { "aluminum_ingot": 1 } },
+		{ "id": "make_silicon", "era": "Modern", "machines": ["smelter"], "seconds": 4, "inputs": { "stone": 4 }, "outputs": { "silicon_plate": 1 } },
+		{ "id": "make_circuit_board", "era": "Modern", "machines": ["assembler_t2"], "seconds": 6, "inputs": { "plastic": 2, "copper_wire": 4 }, "outputs": { "circuit_board": 1 } },
+		{ "id": "make_advanced_processor", "era": "Modern", "machines": ["assembler_t2"], "seconds": 15, "inputs": { "circuit_board": 4, "silicon_plate": 2, "aluminum_ingot": 1 }, "outputs": { "advanced_processor": 1 } },
+		{ "id": "power_oil", "era": "Modern", "machines": ["oil_power_plant"], "seconds": 5, "inputs": { "fuel": 25, "water": 100 }, "outputs": { "superheated_steam": 80 } },
+		{ "id": "air_separation", "era": "Atomic", "machines": ["cryo_plant"], "seconds": 10, "inputs": { "water": 50 }, "outputs": { "liquid_nitrogen": 100, "liquid_oxygen": 50 } },
+		{ "id": "make_rocket_fuel", "era": "Atomic", "machines": ["refinery"], "seconds": 8, "inputs": { "fuel": 50, "liquid_oxygen": 50 }, "outputs": { "rocket_fuel": 50 } },
+		{ "id": "make_heat_transfer_fluid", "era": "Atomic", "machines": ["refinery"], "seconds": 6, "inputs": { "water": 100, "plastic": 1 }, "outputs": { "heat_transfer_fluid": 100 } },
+		{ "id": "enrich_uranium", "era": "Atomic", "machines": ["centrifuge"], "seconds": 20, "inputs": { "uranium_ore": 10, "steel_ingot": 2 }, "outputs": { "enriched_fuel_bars": 1, "depleted_uranium": 9 } },
+		{ "id": "power_nuclear", "era": "Atomic", "machines": ["nuclear_power_plant"], "seconds": 60, "inputs": { "enriched_fuel_bars": 1, "water": 500 }, "outputs": { "nuclear_waste": 1, "superheated_steam": 450 } },
+		{ "id": "milestone_earth_satellite", "era": "Atomic", "machines": ["assembler_t3"], "seconds": 60, "inputs": { "aluminum_ingot": 50, "circuit_board": 30, "silicon_plate": 20 }, "outputs": { "earth_satellite": 1 } },
+		{ "id": "launch_earth_satellite", "era": "Atomic", "machines": ["spaceport"], "seconds": 60, "inputs": { "earth_satellite": 1, "rocket_fuel": 500 }, "outputs": { "science_pack_white": 200 } },
+		{ "id": "milestone_moon_landing", "era": "Atomic", "machines": ["assembler_t3"], "seconds": 90, "inputs": { "steel_ingot": 60, "aluminum_ingot": 80, "advanced_processor": 25, "rocket_fuel": 500 }, "outputs": { "moon_landing_module": 1 } },
+		{ "id": "launch_moon_landing", "era": "Atomic", "machines": ["spaceport"], "seconds": 120, "inputs": { "moon_landing_module": 1, "rocket_fuel": 1000 }, "outputs": { "science_pack_white": 600 } },
+		
+		{ "id": "make_science_red", "era": "Ancient/Classical", "machines": ["assembler_t1"], "seconds": 5, "inputs": { "iron_ingot": 2, "copper_ingot": 1 }, "outputs": { "science_pack_red": 1 } },
+		{ "id": "make_science_green", "era": "Industrial", "machines": ["assembler_t1"], "seconds": 6, "inputs": { "steel_ingot": 1, "copper_wire": 4 }, "outputs": { "science_pack_green": 1 } },
+		{ "id": "make_science_blue", "era": "Modern", "machines": ["assembler_t2"], "seconds": 10, "inputs": { "circuit_board": 2, "plastic": 2 }, "outputs": { "science_pack_blue": 1 } },
+		{ "id": "make_science_purple", "era": "Modern", "machines": ["assembler_t2"], "seconds": 14, "inputs": { "advanced_processor": 1, "aluminum_ingot": 3, "concrete": 2 }, "outputs": { "science_pack_purple": 2 } },
+		{ "id": "make_science_yellow", "era": "Information", "machines": ["assembler_t2"], "seconds": 20, "inputs": { "advanced_processor": 2, "electric_motor": 2, "heat_transfer_fluid": 100 }, "outputs": { "science_pack_yellow": 3 } },
+
+		{ "id": "make_superconducting_magnet", "era": "Information", "machines": ["cryo_plant"], "seconds": 12, "inputs": { "copper_wire": 4, "aluminum_ingot": 2, "liquid_nitrogen": 50 }, "outputs": { "superconducting_magnet": 1 } },
+		{ "id": "make_thermal_shielding", "era": "Information", "machines": ["arc_furnace"], "seconds": 10, "inputs": { "steel_ingot": 5, "silicon_plate": 3 }, "outputs": { "thermal_shielding_plate": 1 } },
+		{ "id": "make_carbon_nanotubes", "era": "Information", "machines": ["refinery"], "seconds": 12, "inputs": { "coal": 5, "plastic": 2 }, "outputs": { "carbon_nanotubes": 1 } },
+		{ "id": "make_reinforced_glass_dome", "era": "Information", "machines": ["arc_furnace"], "seconds": 15, "inputs": { "silicon_plate": 6, "aluminum_ingot": 2 }, "outputs": { "reinforced_glass_dome": 1 } },
+		{ "id": "make_synthetic_nutrients", "era": "Information", "machines": ["refinery"], "seconds": 10, "inputs": { "water": 100, "coal": 2, "liquid_nitrogen": 20 }, "outputs": { "synthetic_nutrients": 2 } },
+		{ "id": "make_robotic_arm", "era": "Information", "machines": ["assembler_t2"], "seconds": 14, "inputs": { "electric_motor": 2, "steel_ingot": 3, "advanced_processor": 1 }, "outputs": { "robotic_arm": 1 } },
+		{ "id": "make_polymer_composite", "era": "Information", "machines": ["refinery"], "seconds": 10, "inputs": { "plastic": 4, "aluminum_ingot": 2 }, "outputs": { "polymer_composite": 1 } },
+		{ "id": "make_life_support_system", "era": "Information", "machines": ["assembler_t2"], "seconds": 20, "inputs": { "aluminum_ingot": 4, "advanced_processor": 2, "liquid_oxygen": 100 }, "outputs": { "life_support_system": 1 } },
+		{ "id": "recycle_depleted_uranium", "era": "Atomic", "machines": ["arc_furnace"], "seconds": 12, "inputs": { "depleted_uranium": 6, "steel_ingot": 2 }, "outputs": { "thermal_shielding_plate": 1 } },
+		{ "id": "condense_superheated_steam", "era": "Information", "machines": ["cryo_plant"], "seconds": 8, "inputs": { "superheated_steam": 200 }, "outputs": { "water": 180 } },
+		{ "id": "reprocess_nuclear_waste", "era": "Information", "machines": ["centrifuge"], "seconds": 30, "inputs": { "nuclear_waste": 5, "concrete": 4 }, "outputs": { "uranium_ore": 4, "vitrified_waste": 1 } },
+		{ "id": "encapsulate_radiation_shielding", "era": "Information", "machines": ["assembler_t2"], "seconds": 15, "inputs": { "vitrified_waste": 1, "steel_ingot": 4, "concrete": 6 }, "outputs": { "thermal_shielding_plate": 2 } },
+		{ "id": "power_rtg_decay", "era": "Information", "machines": ["rtg_generator"], "seconds": 120, "inputs": { "vitrified_waste": 1 }, "outputs": {} },
+		{ "id": "mars_reactor", "era": "Information", "machines": ["assembler_t3"], "seconds": 120, "inputs": { "enriched_fuel_bars": 20, "superconducting_magnet": 40, "thermal_shielding_plate": 50, "advanced_processor": 15, "heat_transfer_fluid": 500 }, "outputs": { "mars_reactor": 1, "nuclear_waste": 10, "superheated_steam": 400 } },
+		{ "id": "mars_hydroponics", "era": "Information", "machines": ["assembler_t3"], "seconds": 120, "inputs": { "carbon_nanotubes": 35, "reinforced_glass_dome": 10, "synthetic_nutrients": 100, "aluminum_ingot": 40, "water": 1000 }, "outputs": { "mars_hydroponics": 1 } },
+		{ "id": "mars_habitation", "era": "Information", "machines": ["assembler_t3"], "seconds": 120, "inputs": { "robotic_arm": 25, "polymer_composite": 60, "life_support_system": 15, "advanced_processor": 20, "concrete": 100 }, "outputs": { "mars_habitation": 1 } },
+		{ "id": "launch_martian_colony", "era": "Information", "machines": ["spaceport"], "seconds": 300, "inputs": { "mars_reactor": 1, "mars_hydroponics": 1, "mars_habitation": 1, "rocket_fuel": 2500 }, "outputs": { "martian_colony_victory": 1 } }
+  ]
+}
